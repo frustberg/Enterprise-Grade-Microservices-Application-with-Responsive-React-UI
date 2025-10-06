@@ -1,0 +1,1 @@
+Notification service consumes order-created events and triggers notifications.

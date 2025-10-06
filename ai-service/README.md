@@ -1,0 +1,1 @@
+AI service returns mock recommendations and can be extended to call ML models.

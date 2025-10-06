@@ -1,0 +1,3 @@
+package com.frustberg.order.model;
+import jakarta.persistence.*; import java.time.Instant;
+@Entity public class Order { @Id @GeneratedValue(strategy=GenerationType.IDENTITY) private Long id; private String username; private String item; private int qty; private Instant createdAt = Instant.now(); public Order(){} public Order(String u,String i,int q){this.username=u;this.item=i;this.qty=q;} public Long getId(){return id;} public String getUsername(){return username;} public String getItem(){return item;} public int getQty(){return qty;} public Instant getCreatedAt(){return createdAt;} public void setUsername(String u){this.username=u;} public void setItem(String i){this.item=i;} public void setQty(int q){this.qty=q;} }

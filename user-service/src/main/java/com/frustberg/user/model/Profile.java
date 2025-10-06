@@ -1,0 +1,3 @@
+package com.frustberg.user.model;
+import jakarta.persistence.*;
+@Entity public class Profile { @Id @GeneratedValue(strategy=GenerationType.IDENTITY) private Long id; private String username; private String fullName; private String email; public Profile(){} public Profile(String u,String f,String e){this.username=u;this.fullName=f;this.email=e;} public Long getId(){return id;} public String getUsername(){return username;} public String getFullName(){return fullName;} public String getEmail(){return email;} public void setFullName(String f){this.fullName=f;} public void setEmail(String e){this.email=e;} }

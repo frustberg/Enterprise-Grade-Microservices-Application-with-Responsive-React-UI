@@ -1,0 +1,16 @@
+server:
+  port: 8085
+spring:
+  application:
+    name: analytics-service
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
+order-service:
+  url: http://order-service:8083/orders

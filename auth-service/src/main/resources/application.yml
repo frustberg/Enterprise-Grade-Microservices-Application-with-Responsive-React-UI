@@ -1,0 +1,27 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: auth-service
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres:5432/demo
+    username: demo
+    password: demo
+  jpa:
+    hibernate:
+      ddl-auto: update
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
+app:
+  jwt:
+    secret: ${APP_JWT_SECRET:change_this_in_prod_change_this_in_prod!}
+    access-token-ms: 900000
+    refresh-token-ms: 1209600000

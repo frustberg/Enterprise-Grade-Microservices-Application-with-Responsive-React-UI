@@ -1,0 +1,1 @@
+Analytics service uses Feign to call order-service and compute simple metrics.

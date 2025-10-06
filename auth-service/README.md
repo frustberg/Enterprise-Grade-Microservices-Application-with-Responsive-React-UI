@@ -1,0 +1,1 @@
+Auth service implements JWT access tokens and persistent refresh tokens stored in Postgres.

@@ -1,0 +1,3 @@
+package com.frustberg.user.controller;
+import com.frustberg.user.model.Profile; import com.frustberg.user.repository.ProfileRepository; import org.springframework.web.bind.annotation.*; import java.util.Map;
+@RestController @RequestMapping("/users") public class ProfileController { private final ProfileRepository repo; public ProfileController(ProfileRepository r){this.repo=r;} @PostMapping("/create") public Profile create(@RequestBody Map<String,String> b){ return repo.save(new Profile(b.get("username"),b.getOrDefault("fullName",""),b.getOrDefault("email",""))); } @GetMapping("/me/{username}") public Object me(@PathVariable String username){ return repo.findByUsername(username).orElse(null); } }

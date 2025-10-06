@@ -1,0 +1,1 @@
+Order service persists orders and publishes events to RabbitMQ.
